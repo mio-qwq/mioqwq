@@ -261,7 +261,7 @@ export const navBarConfig: NavBarConfig = {
 				},
 				{
 					name: "email",
-					url: "mailto:mioqwq@outlook.com",
+					url: "mailto:mioqwq@hotmail.com",
 					external: true,
 					icon: "fa6-solid:envelope",
 				},
@@ -354,7 +354,7 @@ export const profileConfig: ProfileConfig = {
 		{
 			name: "outlook",
 			icon: "fa6-solid:envelope",
-			url: "mailto:mioqwq@outlook.com",
+			url: "mailto:mioqwq@hotmail.com",
 		},
 		{
 			name: "GitHub",
